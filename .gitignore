@@ -77,3 +77,6 @@ $RECYCLE.BIN/
 *.iml
 *.sublime-project
 *.sublime-workspace
+
+# Custom ignores
+uv.lock
