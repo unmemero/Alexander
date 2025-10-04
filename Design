@@ -1,0 +1,9 @@
+Everything will run locally.
+
+In the meantime this is designed for linux, with capacity to extend to Windows and Mac, maybe android.
+
+# Main GUI
+- When the app opens (GUI), it checks for a config json file which contains which knowledge base is installed (kiwix in the meantime is the only one), then it checks if it's installed. If it's not, it installed kiwix into the machine
+- It checks if the folder ~/zims/ exits
+- it then checks which zims are in that folder. If non, it asks the user which zim file to download and install (pulls from kiwix library).
+- It then checks if UV is installed and if not, installs it, as well as any other dependencies to run the MCP server connected to kiwix.
